@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.5 — 2026-12-14
+
+- Ship the standard Apache-2.0 license text so GitHub detects it.
+
 ## 0.1.4 — 2026-11-20
 
 - Support Lean v4.36.0.
